@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.UOLFaultDesk" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/teal_dark</item>
+        <item name="colorPrimaryDark">@color/teal_darker</item>
+        <item name="colorSecondary">@color/teal_light</item>
+        <item name="colorOnSecondary">@color/teal_darker</item>
+        <item name="android:windowBackground">@color/board_bg</item>
+    </style>
+</resources>

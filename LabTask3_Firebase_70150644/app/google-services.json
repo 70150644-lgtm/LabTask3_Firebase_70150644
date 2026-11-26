@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872045510770",
+    "project_id": "uollabfaultdesk-ce5ac",
+    "storage_bucket": "uollabfaultdesk-ce5ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872045510770:android:1b449b1c9db60a9ae542eb",
+        "android_client_info": {
+          "package_name": "com.example.uollabfaultdesk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuub0F9_E8HyB4h7xLBnLYHqx8GCZT3yA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

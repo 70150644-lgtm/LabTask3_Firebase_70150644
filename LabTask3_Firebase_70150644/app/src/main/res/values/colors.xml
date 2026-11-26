@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_dark">#00555A</color>
+    <color name="teal_darker">#003F43</color>
+    <color name="teal_light">#B8F0EA</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="board_bg">#F2F5F6</color>
+    <color name="high_text">#C62828</color>
+    <color name="high_bg">#FDE3E3</color>
+    <color name="normal_text">#2F4FA3</color>
+    <color name="normal_bg">#E2EAFB</color>
+    <color name="open_orange">#E08A00</color>
+    <color name="fixed_green">#2E7D32</color>
+    <color name="fixed_card">#E0E0E0</color>
+    <color name="text_primary">#1B2428</color>
+    <color name="text_secondary">#5F6B70</color>
+</resources>
